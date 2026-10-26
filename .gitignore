@@ -1,0 +1,43 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
+# Large / generated artifacts (never commit these)
+datasets/*
+!datasets/README.md
+!datasets/.gitkeep
+backend/models/*
+!backend/models/.gitkeep
+backend/reports/*
+!backend/reports/.gitkeep
+*.keras
+*.h5
+*.weights.h5
+
+# Uploaded / temporary media
+uploads/
+tmp/
+*.wav
+*.mp3
+*.flac
+*.mp4
+*.mov
+*.avi
+*.webm
+
+# Editors / OS
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+

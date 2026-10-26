@@ -1,0 +1,16 @@
+# GenreAI backend - runtime dependencies
+# Tested-against Python: 3.10 - 3.12 (3.11 recommended on Windows)
+# NOTE: TensorFlow 2.16 requires numpy < 2.0, so numpy is pinned below.
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+pydantic-settings==2.7.1
+python-multipart==0.0.20
+
+numpy==1.26.4
+scipy==1.13.1
+scikit-learn==1.5.2
+librosa==0.10.2.post1
+soundfile==0.12.1
+opencv-python-headless==4.10.0.84
+tensorflow==2.16.2
