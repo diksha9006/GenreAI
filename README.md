@@ -22,6 +22,10 @@ copy .env.example .env
 npm run dev
 ```
 
+## Developer
+
+**Diksha Waghmare**
+
 Then open the address Vite prints (normally http://localhost:5173).
 
 Predictions are only available once the models are trained. Until then the website shows a clear "model not trained"
